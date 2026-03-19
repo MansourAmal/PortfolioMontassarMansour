@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="fr" data-lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Montasar Mansour</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=DM+Mono:wght@300;400&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ====== NAVIGATION ====== -->
+  <nav>
+    <div class="nav-logo">CONSTRUCTION PRO</div>
+    <ul class="nav-links">
+      <li><a href="#about" data-fr="Profil" data-it="Profilo">Profil</a></li>
+      <li><a href="#expertise" data-fr="Expertise" data-it="Competenze">Expertise</a></li>
+      <li><a href="#projects" data-fr="Projets" data-it="Progetti">Projets</a></li>
+      <li><a href="#portfolio" data-fr="Réalisations" data-it="Realizzazioni">Réalisations</a></li>
+      <li><a href="#videos" data-fr="Vidéos" data-it="Video">Vidéos</a></li>
+      <li><a href="#contact" data-fr="Contact" data-it="Contatto">Contact</a></li>
+      <li>
+        <button class="lang-btn active" onclick="setLang('fr')">FR</button>
+        <button class="lang-btn" onclick="setLang('it')">IT</button>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- ====== HERO ====== -->
+  <section id="hero">
+    <div class="hero-left">
+      <div class="hero-tag" data-fr="Construction · Gestion de Chantier" data-it="Costruzione · Gestione Cantiere">
+        Construction · Gestion de Chantier</div>
+      <h1 class="hero-name">Montasar<br><span>Mansour</span></h1>
+      <p class="hero-title" data-fr="Chef d'Équipe Chantier & Coordinateur de Travaux"
+        data-it="Capo Squadra di Cantiere & Coordinatore dei Lavori">Chef d'Équipe Chantier & Coordinateur de Travaux
+      </p>
+      <div class="hero-divider"></div>
+      <div class="hero-meta">
+        <span data-fr="📍 Disponible pour la mobilité internationale"
+          data-it="📍 Disponibile per mobilità internazionale">📍 Disponible pour la mobilité internationale</span><br>
+        <span data-fr="🏗️ Plus de 8 ans d'expérience dans la construction et la gestion de chantier"
+          data-it="🏗️ Oltre 8 anni di esperienza nella costruzione e nella gestione di cantieri">🏗️ Plus de 8 ans
+          d'expérience dans la construction et la gestion de chantier</span>
+      </div>
+      <div class="hero-cta">
+        <a href="#portfolio" class="btn-primary" data-fr="Voir mes Réalisations" data-it="Vedi le mie Opere">Voir mes
+          Réalisations</a>
+        <a href="#contact" class="btn-ghost" data-fr="Me Contacter" data-it="Contattami">Me Contacter</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-visual">
+        <div class="floating-el" style="top:15%;left:10%;animation-delay:0s">🏗️</div>
+        <div class="floating-el" style="top:60%;left:80%;animation-delay:1s">⚙️</div>
+        <div class="floating-el" style="top:80%;left:15%;animation-delay:2s">🔧</div>
+        <div class="floating-el" style="top:25%;left:70%;animation-delay:0.5s">📐</div>
+        <div class="floating-el" style="top:45%;left:45%;animation-delay:1.5s">🏛️</div>
+        <div class="hero-big-icon">🏗️</div>
+        <div class="hero-badge">
+          <div class="hero-badge-inner"><span class="hero-badge-num">8+</span><span class="hero-badge-text"
+              data-fr="Ans d'exp." data-it="Anni esp.">Ans d'exp.</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <div class="scroll-line"></div><span data-fr="DÉFILER" data-it="SCORRI">DÉFILER</span>
+    </div>
+  </section>
+
+  <!-- ====== ABOUT ====== -->
+  <section id="about">
+    <div class="about-portrait reveal">
+      <div class="portrait-frame">
+        <div style="text-align:center;padding:20px;"><img src="img/profile.jpeg"
+            style="width:100%;height:100%;object-fit:cover;"></div>
+      </div>
+      <div class="portrait-accent"></div>
+      <div class="about-stats">
+        <div class="stat-box"><span class="stat-num">8+</span><span class="stat-label" data-fr="Années d'exp."
+            data-it="Anni d'esp.">Années d'exp.</span></div>
+        <div class="stat-box"><span class="stat-num">50+</span><span class="stat-label" data-fr="Chantiers"
+            data-it="Cantieri">Chantiers</span></div>
+        <div class="stat-box"><span class="stat-num">4</span><span class="stat-label" data-fr="Langues"
+            data-it="Lingue">Langues</span></div>
+      </div>
+    </div>
+    <div class="about-content reveal reveal-delay-2">
+      <div class="section-tag" data-fr="Qui suis-je" data-it="Chi sono">Qui suis-je</div>
+      <h2 class="section-title"><em data-fr="Profil" data-it="Profilo">Profil</em><br><span data-fr="Professionnel"
+          data-it="Professionale">Professionnel</span></h2>
+      <p class="about-text"
+        data-fr="Chef d'équipe et poseur de revêtements durs expérimenté avec plus de 8 ans d'expérience dans le secteur du bâtiment. Spécialisé dans la pose de carrelage, marbre et pierre naturelle, la préparation des surfaces et les travaux de finition. Habitué à travailler sur différents types de chantiers et à coordonner des équipes tout en respectant les normes de sécurité et de qualité. Sérieux, organisé et capable de s'adapter rapidement à de nouveaux environnements de travail. Fort de son expérience au sein de l'entreprise familiale, il a développé un sens aigu de la responsabilité et de la gestion de projet. Motivé à mettre ses compétences au service d'entreprises et à contribuer à la réussite des projets de construction."
+        data-it="Caposquadra e posatore di rivestimenti duri con oltre 8 anni di esperienza nel settore delle costruzioni. Specializzato nella posa di piastrelle, marmo e pietra naturale, nella preparazione delle superfici e nelle finiture. Abituato a lavorare su diversi tipi di cantieri e a coordinare squadre rispettando le norme di sicurezza e qualità. Serio, organizzato e capace di adattarsi rapidamente a nuovi ambienti di lavoro. Grazie all'esperienza maturata all'interno dell'azienda di famiglia, ha sviluppato un forte senso di responsabilità e capacità di gestione dei progetti. Motivato a mettere le proprie competenze al servizio delle aziende e a contribuire al successo dei progetti edili.">
+        Chef d'équipe et poseur de revêtements durs expérimenté avec plus de 8 ans d'expérience dans le secteur du
+        bâtiment. Spécialisé dans la pose de carrelage, marbre et pierre naturelle, la préparation des surfaces et les
+        travaux de finition. Habitué à travailler sur différents types de chantiers et à coordonner des équipes tout en
+        respectant les normes de sécurité et de qualité. Sérieux, organisé et capable de s'adapter rapidement à de
+        nouveaux environnements de travail. Fort de son expérience au sein de l'entreprise familiale, il a développé un
+        sens aigu de la responsabilité et de la gestion de projet. Motivé à mettre ses compétences au service
+        d'entreprises et à contribuer à la réussite des projets de construction.
+      </p>
+      <div class="skills-grid">
+        <div class="skill-item"><span class="skill-icon">🏗️</span><span class="skill-name" data-fr="Maçonnerie"
+            data-it="Muratura">Maçonnerie</span></div>
+        <div class="skill-item"><span class="skill-icon">📐</span><span class="skill-name" data-fr="Coffrage-Boisage"
+            data-it="Casseforme">Coffrage-Boisage</span></div>
+        <div class="skill-item"><span class="skill-icon">🪟</span><span class="skill-name" data-fr="Revêtements Durs"
+            data-it="Rivestimenti">Revêtements Durs</span></div>
+        <div class="skill-item"><span class="skill-icon">👷</span><span class="skill-name" data-fr="Chef de Chantier"
+            data-it="Capo Cantiere">Chef de Chantier</span></div>
+        <div class="skill-item"><span class="skill-icon">🔧</span><span class="skill-name"
+            data-fr="Coordination équipes" data-it="Coordinamento">Coordination équipes</span></div>
+        <div class="skill-item"><span class="skill-icon">🚜</span><span class="skill-name" data-fr="Conduite d'engins"
+            data-it="Conduzione Macchine">Conduite d'engins</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== PROJETS ====== -->
+  <section id="projects">
+    <div class="projects-intro reveal">
+      <div class="section-tag reveal" data-fr="Mes Spécialités" data-it="Le Mie Specialità">Mes Spécialités</div>
+      <h2 class="section-title reveal">Domaines <em data-fr="d'Expertise" data-it="di Competenza">d'Expertise</em></h2>
+      <p class="projects-subtitle"
+        data-fr="Cliquez sur une spécialité pour voir les photos et vidéos de mes réalisations."
+        data-it="Clicca su una specialità per vedere foto e video delle mie realizzazioni.">
+        Cliquez sur une spécialité pour voir les photos et vidéos de mes réalisations.
+      </p>
+    </div>
+    <div class="projects-grid">
+
+      <div class="project-card reveal" onclick="openProject('proj1')">
+        <div class="project-thumb"
+          style="background-image:url('img/F40.jpeg'); background-size:cover; background-position:center;">
+          <div class="project-thumb-overlay"></div>
+          <div class="project-category-tag" data-fr="Rénovation" data-it="Ristrutturazione">Rénovation</div>
+        </div>
+        <div class="project-card-body">
+          <h3 class="project-title" data-fr="Rénovation Salle de Bain Moderne" data-it="Ristrutturazione Bagno Moderno">
+            Rénovation Salle de Bain Moderne</h3>
+          <p class="project-desc"
+            data-fr="Démolition, pose de carrelage grand format, douche italienne et finitions haut de gamme."
+            data-it="Demolizione, posa di piastrelle di grande formato, doccia italiana e finiture di alta qualità.">
+            Démolition, pose de carrelage grand format et finitions haut de gamme.</p>
+          <div class="project-tags"><span class="ptag">Carrelage</span><span class="ptag">Finitions</span></div>
+          <div class="project-cta"><span data-fr="Voir le chantier →" data-it="Vedi il cantiere →">Voir le chantier →</span></div>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-1" onclick="openProject('proj2')">
+        <div class="project-thumb"
+          style="background-image:url('img/F10.jpeg'); background-size:cover; background-position:center;">
+          <div class="project-thumb-overlay"></div>
+          <div class="project-category-tag" data-fr="Restauration Pierre Naturelle" data-it="Restauro Pietra Naturale">
+            Restauration Pierre Naturelle</div>
+        </div>
+        <div class="project-card-body">
+          <h3 class="project-title" data-fr="Restauration & Rénovation de Pierre Naturelle"
+            data-it="Restauro & Rinnovo della Pietra Naturale">Restauration &amp; Rénovation de Pierre Naturelle</h3>
+          <p class="project-desc"
+            data-fr="Redonner vie à vos surfaces en pierre naturelle : nettoyage en profondeur, rebouchage des fissures, remplacement de dalles abîmées et traitement protecteur durable. Un résultat comme neuf, en préservant l'authenticité de la matière."
+            data-it="Ridare vita alle superfici in pietra naturale: pulizia profonda, stuccatura delle crepe, sostituzione delle lastre danneggiate e trattamento protettivo duraturo. Un risultato come nuovo, preservando l'autenticità del materiale.">
+            Redonner vie à vos surfaces en pierre naturelle : nettoyage, rebouchage des fissures, remplacement des
+            dalles et traitement protecteur. Un résultat comme neuf, en préservant l'authenticité de la matière.
+          </p>
+          <div class="project-tags">
+            <span class="ptag">Marbre & Calcaire</span>
+            <span class="ptag">Rénovation complète</span>
+            <span class="ptag">Traitement protecteur</span>
+          </div>
+          <div class="project-cta"><span data-fr="Voir le chantier →" data-it="Vedi il cantiere →">Voir le chantier →</span></div>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-1" onclick="openProject('proj3')">
+        <div class="project-thumb"
+          style="background-image:url('img/V20.jpeg'); background-size:cover; background-position:center;">
+          <div class="project-thumb-overlay"></div>
+          <div class="project-category-tag" data-fr="Étanchéité" data-it="Impermeabilizzazione">Étanchéité</div>
+        </div>
+        <div class="project-card-body">
+          <div class="project-meta"></div>
+          <h3 class="project-title" data-fr="Étanchéité & Imperméabilisation"
+            data-it="Impermeabilizzazione & Tenuta Stagna">
+            Étanchéité &amp; Imperméabilisation
+          </h3>
+          <p class="project-desc"
+            data-fr="Protection complète contre l'humidité et les infiltrations : traitement des sols, murs et surfaces exposées à l'eau pour garantir une étanchéité durable avant tout revêtement."
+            data-it="Protezione completa contro umidità e infiltrazioni: trattamento di pavimenti, pareti e superfici esposte all'acqua per garantire una tenuta stagna duratura prima di qualsiasi rivestimento.">
+            Protection complète contre l'humidité et les infiltrations : sols, murs et surfaces exposées — une
+            étanchéité durable avant tout revêtement.
+          </p>
+          <div class="project-tags">
+            <span class="ptag">Étanchéité sol & mur</span>
+            <span class="ptag">Anti-infiltration</span>
+            <span class="ptag">Protection humidité</span>
+          </div>
+          <div class="project-cta">
+            <span data-fr="Voir le chantier →" data-it="Vedi il cantiere →">Voir le chantier →</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-2" onclick="openProject('proj5')">
+        <div class="project-thumb"
+          style="background-image:url('img/F28.jpeg'); background-size:cover; background-position:center;">
+          <div class="project-thumb-overlay"></div>
+          <div class="project-category-tag" data-fr="Cuisine & Vasque" data-it="Cucina & Lavabo">Cuisine & Vasque</div>
+        </div>
+        <div class="project-card-body">
+          <h3 class="project-title" data-fr="Villa Haut de Gamme — Cuisine & Vasques Design"
+            data-it="Villa di Lusso — Cucina & Lavabi Design">
+            Villa Haut de Gamme — Cuisine &amp; Vasques Design
+          </h3>
+          <p class="project-desc"
+            data-fr="Pose de carrelage grand format noir et blanc, îlot central en marbre Statuario, vasques design et revêtements muraux haut de gamme."
+            data-it="Posa di grandi formati nero e bianco, isola centrale in marmo Statuario, lavabi design e rivestimenti murali di lusso.">
+            Pose de carrelage grand format, îlot central en marbre Statuario, vasques design et revêtements haut de gamme.
+          </p>
+          <div class="project-tags">
+            <span class="ptag">Marbre Statuario</span>
+            <span class="ptag">Grand format</span>
+            <span class="ptag">Vasque design</span>
+          </div>
+          <div class="project-cta">
+            <span data-fr="Voir le chantier →" data-it="Vedi il cantiere →">Voir le chantier →</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-3" onclick="openProject('proj6')">
+        <div class="project-thumb"
+          style="background-image:url('img/FACAD2.jpeg'); background-size:cover; background-position:center;">
+          <div class="project-thumb-overlay"></div>
+          <div class="project-category-tag" data-fr="Façade & Extérieur" data-it="Facciata & Esterno">Façade & Extérieur</div>
+        </div>
+        <div class="project-card-body">
+          <div class="project-meta"></div>
+          <h3 class="project-title" data-fr="Façade Marbre & Piscine — Réalisations Extérieures"
+            data-it="Facciata Marmo & Piscina — Realizzazioni Esterne">
+            Façade Marbre &amp; Piscine — Réalisations Extérieures
+          </h3>
+          <p class="project-desc"
+            data-fr="Revêtement de façade en marbre grand format, dallage extérieur et piscine avec cascade mosaïque et margelles en pierre naturelle."
+            data-it="Rivestimento facciata in marmo grande formato, pavimentazione esterna e piscina con cascata a mosaico e bordi in pietra naturale.">
+            Revêtement façade grand format, dallage extérieur et piscine avec cascade mosaïque et margelles pierre naturelle.
+          </p>
+          <div class="project-tags">
+            <span class="ptag">Façade marbre</span>
+            <span class="ptag">Piscine</span>
+            <span class="ptag">Mosaïque</span>
+          </div>
+          <div class="project-cta">
+            <span data-fr="Voir le chantier →" data-it="Vedi il cantiere →">Voir le chantier →</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ====== BEFORE / AFTER ====== -->
+  <section id="portfolio">
+    <div class="portfolio-intro reveal">
+      <div class="section-tag" data-fr="Avant & Après" data-it="Prima & Dopo">Avant &amp; Après</div>
+      <h2 class="section-title">Mes <em data-fr="Réalisations" data-it="Realizzazioni">Réalisations</em></h2>
+      <p data-fr="Survolez chaque carte pour découvrir la transformation."
+        data-it="Passa il cursore su ogni carta per scoprire la trasformazione.">Survolez chaque carte pour découvrir la
+        transformation. Glissez pour comparer l'état initial et le résultat final de mes chantiers.</p>
+    </div>
+    <div class="ba-grid">
+      <div class="ba-card reveal reveal-delay-2">
+        <div class="ba-slider">
+          <div class="ba-side" style="background:#111; overflow:hidden;">
+            <img src="img/F31.jpeg" style="width:100%;height:100%;object-fit:cover;opacity:0.85;">
+            <div class="photo-overlay-grid"></div>
+          </div>
+          <div class="ba-side ba-after" style="background:#111; overflow:hidden;">
+            <img src="img/F33.jpeg" style="width:100%;height:100%;object-fit:cover;">
+            <div class="photo-overlay-grid"></div>
+          </div>
+          <div class="ba-divider"><div class="ba-divider-handle">⇌</div></div>
+          <div class="ba-label" data-fr="AVANT" data-it="PRIMA">AVANT</div>
+          <div class="ba-label ba-label-after" data-fr="APRÈS" data-it="DOPO">APRÈS</div>
+        </div>
+        <div class="ba-project-title" data-fr="Terrasse & Accès Villa" data-it="Terrazza & Accesso Villa">Terrasse &amp; Accès Villa</div>
+        <div class="ba-category" data-fr="DALLAGE" data-it="PAVIMENTAZIONE">DALLAGE</div>
+      </div>
+
+      <div class="ba-card reveal reveal-delay-3">
+        <div class="ba-slider">
+          <div class="ba-side" style="background:#111; overflow:hidden;">
+            <img src="img/après3.jpeg" style="width:100%;height:100%;object-fit:cover;opacity:0.85;">
+            <div class="photo-overlay-grid"></div>
+          </div>
+          <div class="ba-side ba-after" style="background:#111; overflow:hidden;">
+            <img src="img/avant3.jpeg" style="width:100%;height:100%;object-fit:cover;">
+            <div class="photo-overlay-grid"></div>
+          </div>
+          <div class="ba-divider"><div class="ba-divider-handle">⇌</div></div>
+          <div class="ba-label" data-fr="AVANT" data-it="PRIMA">AVANT</div>
+          <div class="ba-label ba-label-after" data-fr="APRÈS" data-it="DOPO">APRÈS</div>
+        </div>
+        <div class="ba-project-title" data-fr="Terrasse Extérieure — Marbre Grand Format"
+          data-it="Terrazza Esterna — Marmo Grande Formato">Terrasse Extérieure — Marbre Grand Format</div>
+        <div class="ba-category" data-fr="REVÊTEMENT MURAL" data-it="RIVESTIMENTO MURALE">REVÊTEMENT MURAL</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== VIDÉOS ====== -->
+  <section id="videos">
+    <div class="section-tag reveal" data-fr="En action" data-it="In azione">En action</div>
+    <h2 class="section-title reveal">Vidéos de <em data-fr="Chantier" data-it="Cantiere">Chantier</em></h2>
+    <div class="video-grid">
+      <div class="video-card reveal reveal-delay-3" onclick="openModal('video1')">
+        <div class="video-thumb">
+          <video src="img/vcomplet1.mp4" muted preload="metadata"
+            style="width:100%;height:100%;object-fit:cover;display:block;"></video>
+          <div class="play-btn"><div class="play-circle">▶</div></div>
+          <div style="position:absolute;bottom:16px;left:16px;font-family:'DM Mono',monospace;font-size:9px;letter-spacing:2px;color:#fff;text-transform:uppercase;background:rgba(28,63,94,0.7);padding:4px 10px;">VILLA</div>
+        </div>
+        <div class="video-info">
+          <div class="video-label" data-fr="Villa Haut de Gamme" data-it="Villa di Lusso">Villa Haut de Gamme</div>
+          <div class="video-title" data-fr="Réalisation Complète — Intérieurs Luxe" data-it="Realizzazione Completa — Interni di Lusso">Réalisation Complète — Intérieurs Luxe</div>
+          <div class="video-desc"
+            data-fr="Visite complète d'une villa haut de gamme : revêtements marbre, finitions luxe et aménagements intérieurs sur mesure."
+            data-it="Visita completa di una villa di lusso: rivestimenti in marmo, finiture di lusso e arredi interni su misura.">
+            Visite complète d'une villa haut de gamme : revêtements marbre, finitions luxe et aménagements intérieurs sur mesure.
+          </div>
+        </div>
+      </div>
+
+      <div class="video-card reveal reveal-delay-3" onclick="openModal('video2')">
+        <div class="video-thumb">
+          <video src="img/vcomplet2.mp4" muted preload="metadata"
+            style="width:100%;height:100%;object-fit:cover;display:block;"></video>
+          <div class="play-btn"><div class="play-circle">▶</div></div>
+          <div style="position:absolute;bottom:16px;left:16px;font-family:'DM Mono',monospace;font-size:9px;letter-spacing:2px;color:#fff;text-transform:uppercase;background:rgba(28,63,94,0.7);padding:4px 10px;">VILLA</div>
+        </div>
+        <div class="video-info">
+          <div class="video-label" data-fr="Villa Haut de Gamme" data-it="Villa di Lusso">Villa Haut de Gamme</div>
+          <div class="video-title" data-fr="Deuxième Réalisation — Finitions & Revêtements" data-it="Seconda Realizzazione — Finiture & Rivestimenti">Deuxième Réalisation — Finitions & Revêtements</div>
+          <div class="video-desc"
+            data-fr="Deuxième villa haut de gamme : pose de revêtements pierre naturelle, marbre et finitions intérieures soignées."
+            data-it="Seconda villa di lusso: posa di rivestimenti in pietra naturale, marmo e finiture interne curate.">
+            Deuxième villa haut de gamme : pose de revêtements pierre naturelle, marbre et finitions intérieures soignées.
+          </div>
+        </div>
+      </div>
+
+      <div class="video-card reveal reveal-delay-2" onclick="openModal('video3')">
+        <div class="video-thumb">
+          <video src="img/vhotel.mp4" muted preload="metadata"
+            style="width:100%;height:100%;object-fit:cover;display:block;"></video>
+          <div class="play-btn"><div class="play-circle">▶</div></div>
+          <div style="position:absolute;bottom:16px;left:16px;font-family:'DM Mono',monospace;font-size:9px;letter-spacing:2px;color:#fff;text-transform:uppercase;background:rgba(28,63,94,0.7);padding:4px 10px;">HÔTEL</div>
+        </div>
+        <div class="video-info">
+          <div class="video-label" data-fr="Chantier Hôtel" data-it="Cantiere Hotel">Chantier Hôtel</div>
+          <div class="video-title" data-fr="Construction Hôtel — Gros Œuvre & Finitions" data-it="Costruzione Hotel — Struttura & Finiture">Construction Hôtel — Gros Œuvre &amp; Finitions</div>
+          <div class="video-desc"
+            data-fr="Suivi complet d'un chantier hôtelier : gros œuvre, coordination des équipes et finitions intérieures."
+            data-it="Monitoraggio completo di un cantiere alberghiero: struttura, coordinamento delle squadre e finiture interne.">
+            Suivi complet d'un chantier hôtelier : gros œuvre, coordination des équipes et finitions intérieures.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== MODAL VIDÉO ====== -->
+  <div class="modal-overlay" id="videoModal">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeModal()">✕ FERMER</button>
+      <div class="modal-video-area" id="modalContent">
+        <video id="modalVideoPlayer" controls style="display:none;"></video>
+        <div id="modalPlaceholder" style="display:flex;flex-direction:column;align-items:center;">
+          <div class="modal-emoji">🎬</div>
+          <p data-fr="Insérez votre lien vidéo ici" data-it="Inserire il link video qui">Insérez votre lien vidéo ici</p>
+          <p style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:2px;color:rgba(255,255,255,0.4);"
+            data-fr="YouTube · MP4 · Vimeo acceptés" data-it="YouTube · MP4 · Vimeo accettati">YouTube · MP4 · Vimeo acceptés</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====== MODAL PROJET ====== -->
+  <div class="project-modal-overlay" id="projectModal">
+    <div class="project-modal">
+      <div class="pmodal-header">
+        <div>
+          <div class="pmodal-category" id="pmodalCategory">Rénovation</div>
+          <h2 class="pmodal-title" id="pmodalTitle">Rénovation Salle de Bain Moderne</h2>
+        </div>
+        <button class="pmodal-close" onclick="closeProject()">✕</button>
+      </div>
+
+      <div class="pmodal-tabs">
+        <button class="pmodal-tab active" onclick="switchTab('photos')" id="tab-photos" data-fr="📷 Photos" data-it="📷 Foto">📷 Photos</button>
+        <button class="pmodal-tab" onclick="switchTab('videos')" id="tab-videos" data-fr="🎬 Vidéos" data-it="🎬 Video">🎬 Vidéos</button>
+      </div>
+
+      <div class="pmodal-tab-content active" id="tab-content-photos">
+        <div id="pmodalGallery"></div>
+        <div class="gallery-lightbox" id="galleryLightbox">
+          <button class="lightbox-nav lightbox-prev" onclick="lightboxNav(-1)">‹</button>
+          <div class="lightbox-img-wrap" id="lightboxImgWrap"></div>
+          <button class="lightbox-nav lightbox-next" onclick="lightboxNav(1)">›</button>
+          <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+          <div class="lightbox-caption">
+            <span class="lightbox-caption-label" id="lightboxLabel"></span>
+            <span class="lightbox-counter" id="lightboxCounter">1 / 1</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="pmodal-tab-content" id="tab-content-videos">
+        <div class="pmodal-video-list" id="pmodalVideoList"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====== CONTACT ====== -->
+  <section id="contact">
+    <div class="contact-left reveal">
+      <div>
+        <div class="section-tag" style="color:rgba(255,255,255,0.5);" data-fr="Travaillons Ensemble" data-it="Lavoriamo Insieme">Travaillons Ensemble</div>
+        <h2 class="section-title"><em data-fr="Prêt pour" data-it="Pronto per">Prêt pour</em><br><span
+            data-fr="votre chantier ?" data-it="il vostro cantiere ?">votre chantier ?</span></h2>
+      </div>
+    </div>
+    <div class="contact-right reveal reveal-delay-2">
+      <div class="availability">
+        <div class="avail-dot"></div><span data-fr="Disponible immédiatement" data-it="Disponibile immediatamente">Disponible immédiatement</span>
+      </div>
+      <p class="contact-cta-text"
+        data-fr="Vous cherchez un conducteur de travaux expérimenté, rigoureux et multilingue pour votre prochain chantier en Europe ?"
+        data-it="Cercate un direttore dei lavori esperto, rigoroso e multilingue per il vostro prossimo cantiere in Europa ?">
+        Vous cherchez un conducteur de travaux expérimenté, rigoureux et multilingue pour votre prochain chantier en Europe ?</p>
+      <div class="contact-links">
+        <a href="tel:+21625827737" class="contact-link"><span class="contact-link-icon">📞</span>
+          <div>
+            <div class="contact-link-label" data-fr="Téléphone" data-it="Telefono">Téléphone</div>
+            <div class="contact-link-value">+216 — 25827737</div>
+          </div>
+        </a>
+        <a href="mailto:Montasarmansour32@gmail.com" class="contact-link"><span class="contact-link-icon">✉️</span>
+          <div>
+            <div class="contact-link-label">Email</div>
+            <div class="contact-link-value">Montasarmansour32@gmail.com</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer>
+    <div class="footer-copy" data-fr="© 2025 · Conducteur de Travaux · BTP" data-it="© 2025 · Direttore dei Lavori · Edilizia">© 2025 · Conducteur de Travaux · BTP</div>
+    <a href="#hero" class="footer-back-top" data-fr="↑ Haut de page" data-it="↑ Torna su">↑ Haut de page</a>
+  </footer>
+
+  <script>
+    // ── Curseur ──────────────────────────────────────────────────────────────
+    const cursor = document.getElementById('cursor');
+    const ring = document.getElementById('cursorRing');
+    let mx = 0, my = 0, rx = 0, ry = 0;
+    document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; cursor.style.left = mx + 'px'; cursor.style.top = my + 'px'; });
+    (function anim() { rx += (mx - rx) * 0.12; ry += (my - ry) * 0.12; ring.style.left = rx + 'px'; ring.style.top = ry + 'px'; requestAnimationFrame(anim); })();
+    document.querySelectorAll('a,button,.ba-card,.video-card,.expertise-card,.project-card').forEach(el => {
+      el.addEventListener('mouseenter', () => { cursor.style.width = '20px'; cursor.style.height = '20px'; ring.style.width = '58px'; ring.style.height = '58px'; });
+      el.addEventListener('mouseleave', () => { cursor.style.width = '10px'; cursor.style.height = '10px'; ring.style.width = '38px'; ring.style.height = '38px'; });
+    });
+
+    // ── Reveal scroll ────────────────────────────────────────────────────────
+    const obs = new IntersectionObserver(entries => entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }), { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+
+    // ── Langue ───────────────────────────────────────────────────────────────
+    function setLang(lang) {
+      document.documentElement.setAttribute('lang', lang);
+      document.documentElement.setAttribute('data-lang', lang);
+      document.querySelectorAll('[data-' + lang + ']').forEach(el => { const v = el.getAttribute('data-' + lang); if (v) el.innerHTML = v; });
+      document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.toggle('active', btn.textContent === lang.toUpperCase()));
+      const mc = document.querySelector('.modal-close'); if (mc) mc.textContent = lang === 'it' ? '✕ CHIUDI' : '✕ FERMER';
+      document.querySelectorAll('.pmodal-tab[data-fr]').forEach(btn => { btn.textContent = btn.getAttribute('data-' + lang) || btn.getAttribute('data-fr'); });
+    }
+
+    // ── Modal vidéo principale ───────────────────────────────────────────────
+    const VIDEO_SOURCES = { video1: 'img/vcomplet1.mp4', video2: 'img/vcomplet2.mp4', video3: 'img/vhotel.mp4' };
+
+    function openModal(key, srcOverride) {
+      const player = document.getElementById('modalVideoPlayer');
+      const ph = document.getElementById('modalPlaceholder');
+      const src = srcOverride || (key ? VIDEO_SOURCES[key] : null);
+      if (src) { player.src = src; player.style.display = 'block'; ph.style.display = 'none'; player.muted = false; player.play().catch(() => {}); }
+      else { player.style.display = 'none'; player.src = ''; ph.style.display = 'flex'; }
+      document.getElementById('videoModal').classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      const player = document.getElementById('modalVideoPlayer');
+      player.pause(); player.src = ''; player.style.display = 'none';
+      document.getElementById('modalPlaceholder').style.display = 'flex';
+      document.getElementById('videoModal').classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    document.getElementById('videoModal').addEventListener('click', function (e) { if (e.target === this) closeModal(); });
+
+    // ── Slider avant/après ───────────────────────────────────────────────────
+    document.querySelectorAll('.ba-card').forEach(card => {
+      const after = card.querySelector('.ba-after'); if (!after) return;
+      card.addEventListener('mousemove', e => { const r = card.getBoundingClientRect(); const x = Math.max(5, Math.min(95, ((e.clientX - r.left) / r.width) * 100)); after.style.clipPath = `inset(0 ${100 - x}% 0 0)`; const d = card.querySelector('.ba-divider'); if (d) d.style.left = x + '%'; });
+      card.addEventListener('mouseleave', () => { after.style.clipPath = 'inset(0 50% 0 0)'; const d = card.querySelector('.ba-divider'); if (d) d.style.left = '50%'; });
+    });
+
+    // ── Navigation smooth ────────────────────────────────────────────────────
+    document.querySelectorAll('a[href^="#"]').forEach(a => { a.addEventListener('click', e => { const t = document.querySelector(a.getAttribute('href')); if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth' }); } }); });
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-links a');
+    window.addEventListener('scroll', () => { let cur = ''; sections.forEach(s => { if (window.scrollY >= s.offsetTop - 100) cur = s.id; }); navLinks.forEach(a => { a.style.color = a.getAttribute('href') === '#' + cur ? 'var(--accent)' : ''; }); });
+
+    // ══════════════════════════════════════════════════════════════════════════
+    // DONNÉES DES PROJETS
+    // ══════════════════════════════════════════════════════════════════════════
+    const PROJECTS = {
+      proj1: {
+        fr: { title: 'Rénovation Salle de Bain Moderne', category: 'Rénovation' },
+        it: { title: 'Ristrutturazione Bagno Moderno', category: 'Ristrutturazione' },
+        groups: [
+          {
+            title: { fr: 'Démolition & Préparation', it: 'Demolizione & Preparazione' },
+            desc: { fr: 'Traçage au laser et organisation des emplacements pour les équipements sanitaires', it: 'Tracciatura laser e organizzazione degli spazi per le attrezzature sanitarie' },
+            photos: [
+              { src: 'img/F1.jpeg', label: { fr: 'Salle avant travaux', it: 'Stanza prima dei lavori' } },
+              { src: 'img/F2.jpeg', label: { fr: 'Démolition carrelage', it: 'Demolizione piastrelle' } },
+              { src: 'img/F3.jpeg', label: { fr: 'Préparation murs', it: 'Preparazione pareti' } },
+            ]
+          },
+          {
+            title: { fr: 'Réalisations Terminées — Salles de Bain Haut de Gamme', it: 'Realizzazioni Completate — Bagni di Lusso' },
+            desc: { fr: 'Résultats finaux sur différents chantiers — marbre, jacuzzi, vasques design et éclairage LED', it: 'Risultati finali su diversi cantieri — marmo, jacuzzi, lavabi design e illuminazione LED' },
+            photos: [
+              { src: 'img/apres1.jpeg', label: { fr: 'Salle de bain marbre vert & blanc — baignoire encastrée', it: 'Bagno marmo verde & bianco — vasca incassata' } },
+              { src: 'img/F36.jpeg', label: { fr: 'Salle de bain panoramique — douche italienne & vasque bois', it: 'Bagno panoramico — doccia italiana & lavabo legno' } },
+              { src: 'img/F37.jpeg', label: { fr: 'Salle de bain dorée — double vasque pierre naturelle', it: 'Bagno dorato — doppio lavabo pietra naturale' } },
+              { src: 'img/F38.jpeg', label: { fr: 'Salle de bain grise — éclairage LED intégré', it: 'Bagno grigio — illuminazione LED integrata' } },
+              { src: 'img/F39.jpeg', label: { fr: 'Salle de bain jacuzzi — marbre Statuario & vasque ronde', it: 'Bagno jacuzzi — marmo Statuario & lavabo rotondo' } },
+              { src: 'img/F40.jpeg', label: { fr: 'Salle de bain luxe — baignoire & revêtement bicolore', it: 'Bagno lusso — vasca & rivestimento bicolore' } },
+              { src: 'img/F41.jpeg', label: { fr: 'Salle de bain noir & blanc — jacuzzi & double vasque', it: 'Bagno nero & bianco — jacuzzi & doppio lavabo' } },
+            ]
+          },
+        ],
+        videos: [
+          { type: 'mp4', src: 'img/V4.mp4', title: { fr: 'Pose Carrelage Grand Format', it: 'Posa Piastrelle Grande Formato' }, desc: { fr: 'Installation de carrelage mural, création du plan vasque suspendu et des niches de rangement intégrées.', it: 'Installazione di piastrelle a parete, creazione del piano lavabo sospeso e delle nicchie integrate.' } },
+          { type: 'mp4', src: 'img/V5.mp4', title: { fr: 'Salle de bain contemporaine terminée', it: 'Bagno contemporaneo completato' }, desc: { fr: 'Réalisation complète avec éclairage LED intégré, finitions et design.', it: 'Realizzazione completa con illuminazione LED integrata, finiture e design.' } },
+        ],
+      },
+      proj2: {
+        fr: { title: 'Restauration & Rénovation de Pierre Naturelle', category: 'Restauration Pierre Naturelle' },
+        it: { title: 'Restauro & Rinnovo della Pietra Naturale', category: 'Restauro Pietra Naturale' },
+        groups: [
+          {
+            title: { fr: 'Inspection & Préparation des Dalles', it: 'Ispezione & Preparazione delle Lastre' },
+            desc: { fr: 'Contrôle qualité et sélection des dalles de marbre blanc veiné : vérification des bords, des tranches et de l\'état de surface avant toute intervention.', it: 'Controllo qualità e selezione delle lastre di marmo bianco venato: verifica dei bordi, delle sezioni e dello stato superficiale prima di ogni intervento.' },
+            photos: [
+              { src: 'img/F4.jpeg', label: { fr: 'Assemblage d\'angle — état avant intervention', it: 'Assemblaggio angolo — stato prima dell\'intervento' } },
+              { src: 'img/F5.jpeg', label: { fr: 'Tranche de dalle — profil brut', it: 'Sezione lastra — profilo grezzo' } },
+              { src: 'img/F6.jpeg', label: { fr: 'Bord de dalle — inspection initiale', it: 'Bordo lastra — ispezione iniziale' } },
+            ]
+          },
+          {
+            title: { fr: 'Découpe & Façonnage des Angles', it: 'Taglio & Sagomatura degli Angoli' },
+            desc: { fr: 'Tracé de précision, découpe à la scie diamant et assemblage des onglets à 45° avec colle époxy. Chaque angle est ajusté, calé et poncé pour une finition impeccable.', it: 'Tracciatura di precisione, taglio con sega diamantata e assemblaggio degli angoli a 45° con colla epossidica. Ogni angolo viene regolato, bloccato e levigato per una finitura impeccabile.' },
+            photos: [
+              { src: 'img/F7.jpeg', label: { fr: 'Application colle époxy — assemblage angle', it: 'Applicazione colla epossidica — assemblaggio angolo' } },
+              { src: 'img/F8.jpeg', label: { fr: 'Cale de maintien pendant la prise', it: 'Spessore di supporto durante l\'indurimento' } },
+              { src: 'img/F9.jpeg', label: { fr: 'Surface poncée après assemblage', it: 'Superficie levigata dopo l\'assemblaggio' } },
+              { src: 'img/F10.jpeg', label: { fr: 'Angle terminé — vue de dessus', it: 'Angolo completato — vista dall\'alto' } },
+              { src: 'img/F11.jpeg', label: { fr: 'Tracé de découpe diagonale', it: 'Tracciatura di taglio diagonale' } },
+              { src: 'img/F12.jpeg', label: { fr: 'Profil de bord — finition arrondie', it: 'Profilo del bordo — finitura arrotondata' } },
+            ]
+          },
+          {
+            title: { fr: 'Pose Intérieure — Fontaine Décorative', it: 'Posa Interna — Fontana Decorativa' },
+            desc: { fr: 'Revêtement en mosaïque de marbre sur fontaine murale avec tête de lion en relief : ajustement des listels, application à la colle à chaud et jointoiement soigné.', it: 'Rivestimento in mosaico di marmo su fontana a parete con testa di leone in rilievo: regolazione dei listelli, applicazione con colla a caldo e stuccatura accurata.' },
+            photos: [
+              { src: 'img/F13.jpeg', label: { fr: 'Inspection de la fontaine murale', it: 'Ispezione della fontana a parete' } },
+              { src: 'img/F14.jpeg', label: { fr: 'Ajustement du listel marbre', it: 'Regolazione del listello in marmo' } },
+              { src: 'img/F15.jpeg', label: { fr: 'Application colle à chaud sur joint', it: 'Applicazione colla a caldo sul giunto' } },
+            ]
+          },
+          {
+            title: { fr: 'Repolissage & Ravivage du Marbre', it: 'Lucidatura & Ravvivamento del Marmo' },
+            desc: { fr: 'Repolissage de surface en marbre par application de produit cristallisant, activé à la chaleur pour fusionner avec la pierre et restituer sa brillance naturelle profonde.', it: 'Lucidatura della superficie in marmo tramite applicazione di prodotto cristallizzante, attivato con il calore per fondersi con la pietra e restituirne la brillantezza naturale profonda.' },
+            photos: [
+              { src: 'img/F16.jpeg', label: { fr: 'Surface marbre avant traitement — aspect terne', it: 'Superficie marmo prima del trattamento — aspetto opaco' } },
+              { src: 'img/F17.jpeg', label: { fr: 'Application du produit cristallisant à chaud', it: 'Applicazione del prodotto cristallizzante a caldo' } },
+              { src: 'img/F18.jpeg', label: { fr: 'Brillance naturelle retrouvée', it: 'Brillantezza naturale ritrovata' } },
+            ]
+          },
+        ],
+        videos: [],
+      },
+      proj3: {
+        fr: { title: 'Étanchéité & Imperméabilisation', category: 'Étanchéité' },
+        it: { title: 'Impermeabilizzazione & Tenuta Stagna', category: 'Impermeabilizzazione' },
+        groups: [
+          {
+            title: { fr: 'Préparation du Produit d\'Étanchéité', it: 'Preparazione del Prodotto Impermeabilizzante' },
+            desc: { fr: 'Dosage et malaxage soigneux du produit imperméabilisant bicomposant pour obtenir une consistance homogène et prête à l\'application.', it: 'Dosaggio e miscelazione accurata del prodotto impermeabilizzante bicomponente per ottenere una consistenza omogenea e pronta all\'applicazione.' },
+            photos: [
+              { src: 'img/v19.jpeg', label: { fr: 'Produit imperméabilisant prêt à appliquer', it: 'Prodotto impermeabilizzante pronto all\'applicazione' } },
+            ]
+          },
+          {
+            title: { fr: 'Application de l\'Étanchéité', it: 'Applicazione dell\'Impermeabilizzazione' },
+            desc: { fr: 'Enduction complète des sols et murs exposés à l\'humidité — imperméabilisation en couches successives pour une protection totale et durable avant pose du revêtement.', it: 'Stesura completa su pavimenti e pareti esposte all\'umidità — impermeabilizzazione a strati successivi per una protezione totale e duratura prima della posa del rivestimento.' },
+            photos: [
+              { src: 'img/V20.jpeg', label: { fr: 'Application 1ère couche sol et murs', it: 'Applicazione 1° strato pavimento e pareti' } },
+              { src: 'img/V21.jpeg', label: { fr: 'Étanchéité terminée — surface prête', it: 'Impermeabilizzazione completata — superficie pronta' } },
+              { src: 'img/etachité.jpeg', label: { fr: 'Étanchéité terminée — surface prête', it: 'Impermeabilizzazione completata — superficie pronta' } },
+            ]
+          },
+        ],
+        videos: [
+          { type: 'mp4', src: 'img/v1.mp4', title: { fr: 'Préparation du Produit', it: 'Preparazione del Prodotto' }, desc: { fr: 'Dosage et malaxage du produit imperméabilisant pour obtenir un mélange homogène prêt à l\'application.', it: 'Dosaggio e miscelazione del prodotto impermeabilizzante per ottenere un impasto omogeneo pronto all\'applicazione.' } },
+          { type: 'mp4', src: 'img/v3.mp4', title: { fr: 'Nettoyage & Préparation des Surfaces', it: 'Pulizia & Preparazione delle Superfici' }, desc: { fr: 'Nettoyage en profondeur et préparation des surfaces avant application de l\'étanchéité.', it: 'Pulizia approfondita e preparazione delle superfici prima dell\'applicazione dell\'impermeabilizzazione.' } },
+          { type: 'mp4', src: 'img/v2.mp4', title: { fr: 'Application de l\'Étanchéité', it: 'Applicazione dell\'Impermeabilizzazione' }, desc: { fr: 'Enduction des sols et murs — application du produit imperméabilisant pour une protection complète contre l\'humidité et les infiltrations.', it: 'Stesura su pavimenti e pareti — applicazione del prodotto impermeabilizzante per una protezione completa contro umidità e infiltrazioni.' } },
+          { type: 'mp4', src: 'img/étanchité-finale.mp4', title: { fr: 'Étanchéité terminée — surface prête', it: 'Impermeabilizzazione completata — superficie pronta' }, desc: { fr: '', it: '' } },
+        ],
+      },
+      proj5: {
+        fr: { title: 'Villa Haut de Gamme — Cuisine & Vasques Design', category: 'Cuisine & Vasque' },
+        it: { title: 'Villa di Lusso — Cucina & Lavabi Design', category: 'Cucina & Lavabo' },
+        groups: [
+          {
+            title: { fr: 'Cuisine — Pose en Cours', it: 'Cucina — Posa in Corso' },
+            desc: { fr: 'Installation de l\'îlot central en marbre Statuario blanc veiné et carrelage noir grand format', it: 'Installazione dell\'isola centrale in marmo Statuario bianco venato e piastrelle nere grande formato' },
+            photos: [
+              { src: 'img/F22.jpeg', label: { fr: 'Îlot central marbre Statuario — pose en cours', it: 'Isola centrale marmo Statuario — posa in corso' } },
+              { src: 'img/F23.jpeg', label: { fr: 'Tranche îlot — colle et support', it: 'Sezione isola — colla e supporto' } },
+              { src: 'img/F24.jpeg', label: { fr: 'Coordination équipe — ajustement îlot', it: 'Coordinamento squadra — regolazione isola' } },
+            ]
+          },
+          {
+            title: { fr: 'Salle de Bain & Vasques', it: 'Bagno & Lavabi' },
+            desc: { fr: 'Revêtement mural marbre noir Sahara et pose du plan vasque suspendu double', it: 'Rivestimento a parete in marmo nero Sahara e posa del piano lavabo sospeso doppio' },
+            photos: [
+              { src: 'img/F25.jpeg', label: { fr: 'Carrelage noir posé — plan vasque suspendu', it: 'Piastrelle nere posate — piano lavabo sospeso' } },
+              { src: 'img/F26.jpeg', label: { fr: 'Dos carrelage — préparation support', it: 'Retro piastrella — preparazione supporto' } },
+              { src: 'img/F27.jpeg', label: { fr: 'Plan vasque bois & marbre noir — finition', it: 'Piano lavabo legno & marmo nero — finitura' } },
+            ]
+          },
+          {
+            title: { fr: 'Résultat Final', it: 'Risultato Finale' },
+            desc: { fr: 'Cuisine et salle de bain terminées — rendu haut de gamme', it: 'Cucina e bagno completati — risultato di lusso' },
+            photos: [
+              { src: 'img/F28.jpeg', label: { fr: 'Cuisine terminée — vue d\'ensemble', it: 'Cucina completata — vista d\'insieme' } },
+              { src: 'img/F29.jpeg', label: { fr: 'Double vasque design — finition complète', it: 'Doppio lavabo design — finitura completa' } },
+            ]
+          },
+        ],
+        videos: [],
+      },
+      proj6: {
+        fr: { title: 'Façade Marbre & Piscine — Réalisations Extérieures', category: 'Façade & Extérieur' },
+        it: { title: 'Facciata Marmo & Piscina — Realizzazioni Esterne', category: 'Facciata & Esterno' },
+        groups: [
+          {
+            title: { fr: 'Façade Marbre Grand Format — Slim Optique', it: 'Facciata Marmo Grande Formato — Effetto Slim' },
+            desc: { fr: 'Revêtement extérieur en marbre gris veiné grand format sur bâtiment commercial + dallage entrée', it: 'Rivestimento esterno in marmo grigio venato grande formato su edificio commerciale + pavimentazione ingresso' },
+            photos: [
+              { src: 'img/facad1.jpeg', label: { fr: 'Détail façade marbre — entrée principale', it: 'Dettaglio facciata marmo — ingresso principale' } },
+              { src: 'img/FACAD2.jpeg', label: { fr: 'Vue d\'ensemble façade — bâtiment terminé', it: 'Vista generale facciata — edificio completato' } },
+            ]
+          },
+          {
+            title: { fr: 'Piscine avec Cascade & Mosaïque', it: 'Piscina con Cascata & Mosaico' },
+            desc: { fr: 'Réalisation complète : margelles pierre naturelle, mosaïque intérieure, cascade intégrée et habillage bois', it: 'Realizzazione completa: bordi in pietra naturale, mosaico interno, cascata integrata e rivestimento in legno' },
+            photos: [
+              { src: 'img/picine1.jpeg', label: { fr: 'Piscine terminée — cascade & mosaïque', it: 'Piscina completata — cascata & mosaico' } },
+            ]
+          },
+        ],
+        videos: [
+          { type: 'mp4', src: 'img/VEXTERIEUR.mp4', title: { fr: 'Visite Extérieure — Façade & Piscine', it: 'Visita Esterna — Facciata & Piscina' }, desc: { fr: 'Tour complet des réalisations extérieures : façade marbre grand format et piscine avec cascade.', it: 'Tour completo delle realizzazioni esterne: facciata in marmo grande formato e piscina con cascata.' } },
+        ],
+      },
+    };
+
+    // ── Helpers ──────────────────────────────────────────────────────────────
+    function flatPhotos(proj) {
+      const flat = [];
+      (proj.groups || []).forEach(g => (g.photos || []).forEach(p => flat.push(p)));
+      return flat;
+    }
+
+    // ── Lightbox ─────────────────────────────────────────────────────────────
+    let lbPhotos = [], lbIdx = 0;
+    const currentLang = () => document.documentElement.getAttribute('data-lang') || 'fr';
+
+    function openLightbox(photos, idx) {
+      lbPhotos = photos; lbIdx = idx;
+      renderLightbox();
+      document.getElementById('galleryLightbox').classList.add('open');
+    }
+    function renderLightbox() {
+      const p = lbPhotos[lbIdx];
+      const lang = currentLang();
+      const label = typeof p.label === 'object' ? (p.label[lang] || p.label.fr) : p.label;
+      const wrap = document.getElementById('lightboxImgWrap');
+      if (p.src) {
+        wrap.innerHTML = `<img src="${p.src}" alt="${label}" class="lightbox-real-img">`;
+      } else {
+        wrap.innerHTML = `<div class="lightbox-placeholder" style="background:${p.color || 'rgba(0,0,0,0.5)'}"><span class="lb-emoji">${p.emoji || '🏗️'}</span><span class="lb-label">${label}</span></div>`;
+      }
+      document.getElementById('lightboxLabel').textContent = label;
+      document.getElementById('lightboxCounter').textContent = `${lbIdx + 1} / ${lbPhotos.length}`;
+    }
+    function lightboxNav(dir) { lbIdx = (lbIdx + dir + lbPhotos.length) % lbPhotos.length; renderLightbox(); }
+    function closeLightbox() { document.getElementById('galleryLightbox').classList.remove('open'); }
+
+    // ── Modal projet ─────────────────────────────────────────────────────────
+    function openProject(id) {
+      const lang = currentLang();
+      const proj = PROJECTS[id]; if (!proj) return;
+
+      document.getElementById('pmodalTitle').textContent = proj[lang]?.title || proj.fr.title;
+      document.getElementById('pmodalCategory').textContent = proj[lang]?.category || proj.fr.category;
+
+      const gallery = document.getElementById('pmodalGallery');
+      gallery.innerHTML = '';
+      const allPhotos = flatPhotos(proj);
+      let globalIdx = 0;
+
+      (proj.groups || []).forEach((group) => {
+        const groupTitle = typeof group.title === 'object' ? (group.title[lang] || group.title.fr) : group.title;
+        const groupDesc  = typeof group.desc  === 'object' ? (group.desc[lang]  || group.desc.fr)  : (group.desc || '');
+
+        const grpEl = document.createElement('div');
+        grpEl.className = 'gallery-group';
+        grpEl.innerHTML = `
+          <div class="gallery-group-header">
+            <span class="gallery-group-title">${groupTitle}</span>
+            <span class="gallery-group-desc">${groupDesc}</span>
+          </div>
+          <div class="gallery-group-photos"></div>
+        `;
+        gallery.appendChild(grpEl);
+
+        const photosEl = grpEl.querySelector('.gallery-group-photos');
+        const startIdx = globalIdx;
+
+        (group.photos || []).forEach((p, i) => {
+          const idx = startIdx + i;
+          const label = typeof p.label === 'object' ? (p.label[lang] || p.label.fr) : p.label;
+          const div = document.createElement('div');
+          div.className = 'gallery-item';
+
+          if (p.src) {
+            div.style.background = '#111';
+            div.innerHTML = `
+              <img src="${p.src}" alt="${label}" loading="lazy">
+              <div class="gallery-item-zoom"><div class="gallery-item-zoom-circle">🔍</div></div>
+              <div class="gallery-item-label">${label}</div>
+              <div class="gallery-item-num">${String(idx + 1).padStart(2, '0')}</div>
+            `;
+          } else {
+            div.style.background = p.color || 'rgba(0,0,0,0.05)';
+            div.innerHTML = `
+              <div class="gallery-item-placeholder"><span class="gi-emoji">${p.emoji || '🏗️'}</span></div>
+              <div class="gallery-item-zoom"><div class="gallery-item-zoom-circle">🔍</div></div>
+              <div class="gallery-item-label">${label}</div>
+              <div class="gallery-item-num">${String(idx + 1).padStart(2, '0')}</div>
+            `;
+          }
+
+          div.onclick = () => openLightbox(allPhotos, idx);
+          photosEl.appendChild(div);
+          globalIdx++;
+        });
+      });
+
+      // ── Vidéos
+      const vList = document.getElementById('pmodalVideoList');
+      vList.innerHTML = '';
+
+      if (!proj.videos || proj.videos.length === 0) {
+        vList.innerHTML = `<div class="no-video-msg"><span class="no-vid-icon">🎬</span><p>${lang === 'it' ? 'Nessun video disponibile per questo progetto.' : 'Aucune vidéo disponible pour ce projet.'}</p></div>`;
+      } else {
+        proj.videos.forEach(v => {
+          const div = document.createElement('div');
+          div.className = 'pmodal-video-item';
+          const isReal = v.type === 'mp4' && v.src;
+          const vTitle = typeof v.title === 'object' ? (v.title[lang] || v.title.fr) : v.title;
+          const vDesc  = typeof v.desc  === 'object' ? (v.desc[lang]  || v.desc.fr)  : v.desc;
+
+          div.innerHTML = `
+            <div class="pmodal-video-thumb">
+              ${isReal ? `<video src="${v.src}" preload="metadata" muted></video>` : `<span class="vid-emoji">${v.emoji || '🎬'}</span>`}
+              <div class="pmodal-video-play"><div class="vid-play-icon">▶</div></div>
+            </div>
+            <div class="pmodal-video-info">
+              <div class="pmodal-video-label">VIDÉO</div>
+              <div class="pmodal-video-title">${vTitle}</div>
+              <div class="pmodal-video-desc">${vDesc}</div>
+            </div>
+            <div class="pmodal-video-meta">
+              ${v.duration ? `<span class="pmodal-video-duration">${v.duration}</span>` : ''}
+              <span class="pmodal-vid-arrow">→</span>
+            </div>
+          `;
+
+          div.onclick = () => { closeProject(); openModal(null, isReal ? v.src : null); };
+          vList.appendChild(div);
+        });
+      }
+
+      switchTab('photos');
+      document.getElementById('projectModal').classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    // ── CORRECTION : closeProject déclarée globalement ────────────────────
+    function closeProject() {
+      document.getElementById('projectModal').classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    // Empêche les clics à l'intérieur du modal de le fermer
+    document.querySelector('.project-modal').addEventListener('click', function (e) {
+      e.stopPropagation();
+    });
+
+    // Ferme si on clique sur l'overlay (fond sombre)
+    document.getElementById('projectModal').addEventListener('click', function (e) {
+      if (e.target === this) closeProject();
+    });
+
+    // ── Tabs ─────────────────────────────────────────────────────────────────
+    function switchTab(name) {
+      document.querySelectorAll('.pmodal-tab').forEach(t => t.classList.remove('active'));
+      document.querySelectorAll('.pmodal-tab-content').forEach(c => c.classList.remove('active'));
+      document.getElementById('tab-' + name).classList.add('active');
+      document.getElementById('tab-content-' + name).classList.add('active');
+    }
+
+    // ── Clavier ──────────────────────────────────────────────────────────────
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') { closeModal(); closeProject(); closeLightbox(); }
+      if (document.getElementById('galleryLightbox').classList.contains('open')) {
+        if (e.key === 'ArrowRight') lightboxNav(1);
+        if (e.key === 'ArrowLeft') lightboxNav(-1);
+      }
+    });
+  </script>
+
+</body>
+</html>
